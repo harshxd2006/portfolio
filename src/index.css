@@ -21,7 +21,7 @@ html {
 body {
   margin: 0;
   overflow-x: hidden;
-  background: #000000;
+  background: #0E1517;
   color: #ffffff;
   font-family: var(--font-dm);
   -webkit-font-smoothing: antialiased;
@@ -326,7 +326,7 @@ body {
   width: 100%;
   height: 100%;
   pointer-events: none;
-  background: #000000;
+  background: #0E1517;
   transform: translateZ(0);
 }
 
@@ -340,19 +340,19 @@ body {
   background:
     radial-gradient(
       ellipse 70% 50% at 20% 80%,
-      rgba(52, 255, 168, 0.06) 0%,
+      rgba(54, 74, 79, 0.22) 0%,
       transparent 55%
     ),
     radial-gradient(
       ellipse 60% 45% at 85% 20%,
-      rgba(139, 92, 246, 0.07) 0%,
+      rgba(54, 74, 79, 0.16) 0%,
       transparent 50%
     ),
     radial-gradient(
       ellipse 95% 85% at 50% 45%,
       transparent 35%,
-      rgba(0, 0, 0, 0.45) 75%,
-      rgba(0, 0, 0, 0.75) 100%
+      rgba(14, 21, 23, 0.45) 75%,
+      rgba(14, 21, 23, 0.85) 100%
     );
   pointer-events: none;
 }
@@ -395,10 +395,10 @@ body {
 
 .hero-landing {
   background:
-    radial-gradient(circle at 52% 37%, rgba(190, 255, 255, 0.12), transparent 9%),
-    radial-gradient(circle at 50% 42%, rgba(58, 255, 224, 0.12), transparent 24%),
-    radial-gradient(circle at 88% 12%, rgba(139, 92, 246, 0.12), transparent 28%),
-    linear-gradient(135deg, #020606 0%, #07100f 48%, #000000 100%);
+    radial-gradient(circle at 52% 37%, rgba(54, 74, 79, 0.25), transparent 18%),
+    radial-gradient(circle at 50% 42%, rgba(54, 74, 79, 0.18), transparent 32%),
+    radial-gradient(circle at 88% 12%, rgba(54, 74, 79, 0.15), transparent 28%),
+    linear-gradient(135deg, #090e0f 0%, #0e1517 48%, #070b0c 100%);
 }
 
 .hero-landing::before {

@@ -155,7 +155,7 @@ export default function TunnelCanvas2D({ scrollYProgress, scrollRef }) {
       const shiftX = mouseXShift - snakeX * depthSway;
       const shiftY = mouseYShift - snakeY * depthSway;
 
-      ctx.fillStyle = '#000';
+      ctx.fillStyle = '#0E1517';
       ctx.fillRect(0, 0, w, h);
       ctx.globalCompositeOperation = 'lighter';
 
@@ -180,8 +180,8 @@ export default function TunnelCanvas2D({ scrollYProgress, scrollRef }) {
 
         const vEdge = clamp((p.r - 10.0) / 8.0, 0, 1);
 
-        const inner = { r: 230, g: 255, b: 248 };
-        const outer = AURORA_RGB.mint;
+        const inner = { r: 240, g: 253, b: 255 };
+        const outer = AURORA_RGB.iceCyan;
         const edgeRgb = lerpAuroraRgb(inner, outer, vEdge);
         const tint = uWarp * 0.5 + scrollDepth * 0.25;
         const warpRgb = lerpAuroraRgb(edgeRgb, AURORA_RGB.violet, tint);
@@ -215,7 +215,7 @@ export default function TunnelCanvas2D({ scrollYProgress, scrollRef }) {
       });
 
       const ringCount = perf.lowPower ? 8 : 14;
-      ctx.strokeStyle = `rgba(52, 180, 140, ${0.18 + scrollDepth * 0.12})`;
+      ctx.strokeStyle = `rgba(125, 249, 255, ${0.18 + scrollDepth * 0.12})`;
       ctx.lineWidth = 1;
       for (let i = 0; i < ringCount; i++) {
         const zOffset = (i / ringCount) * TUNNEL_LENGTH;

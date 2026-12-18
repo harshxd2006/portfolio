@@ -17,7 +17,7 @@ function createProceduralTunnelTexture(isLowPower) {
   canvas.height = size;
   const ctx = canvas.getContext('2d');
 
-  ctx.fillStyle = '#02060a';
+  ctx.fillStyle = '#0E1517';
   ctx.fillRect(0, 0, size, size);
 
   const numCols = isLowPower ? 16 : 20;
@@ -25,36 +25,36 @@ function createProceduralTunnelTexture(isLowPower) {
   const colW = size / numCols;
   const rowH = size / numRows;
 
-  // Render metallic panel shading
+  // Render metallic panel shading with #364A4F lighting texture accents
   for (let r = 0; r < numRows; r++) {
     for (let c = 0; c < numCols; c++) {
       const x = c * colW;
       const y = r * rowH;
-      ctx.fillStyle = (c % 2 === 0) ? '#040d12' : '#02070a';
+      ctx.fillStyle = (c % 2 === 0) ? '#121d20' : '#0B1113';
       ctx.fillRect(x + 1, y + 1, colW - 2, rowH - 2);
     }
   }
 
-  // Render longitudinal energy rib lines
+  // Render longitudinal energy rib lines matching the reference image's ice-cyan & white light streaks
   for (let i = 0; i < numCols; i++) {
     const x = i * colW;
 
-    ctx.strokeStyle = 'rgba(52, 255, 200, 0.45)';
+    ctx.strokeStyle = 'rgba(125, 249, 255, 0.55)';
     ctx.lineWidth = 3;
     ctx.beginPath();
     ctx.moveTo(x, 0);
     ctx.lineTo(x, size);
     ctx.stroke();
 
-    ctx.strokeStyle = '#34ffa8';
+    ctx.strokeStyle = '#7df9ff';
     ctx.lineWidth = 1.5;
     ctx.beginPath();
     ctx.moveTo(x, 0);
     ctx.lineTo(x, size);
     ctx.stroke();
 
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.85)';
-    ctx.lineWidth = 0.8;
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.95)';
+    ctx.lineWidth = 0.9;
     ctx.beginPath();
     ctx.moveTo(x, 0);
     ctx.lineTo(x, size);
@@ -64,7 +64,7 @@ function createProceduralTunnelTexture(isLowPower) {
   // Render horizontal pipe joint rings
   for (let j = 0; j < numRows; j++) {
     const y = j * rowH;
-    ctx.strokeStyle = 'rgba(52, 255, 180, 0.55)';
+    ctx.strokeStyle = 'rgba(186, 230, 253, 0.45)';
     ctx.lineWidth = 1.2;
     ctx.beginPath();
     ctx.moveTo(0, y);
@@ -83,7 +83,7 @@ function createProceduralTunnelTexture(isLowPower) {
 function createLinesMaterial(linesTex) {
   return new THREE.MeshBasicMaterial({
     map: linesTex,
-    color: new THREE.Color(0x34ffa8),
+    color: new THREE.Color(0x7df9ff),
     side: THREE.BackSide,
     transparent: true,
     opacity: 0.95,
@@ -340,13 +340,13 @@ export default function GLTFTunnel({ scrollYProgress, scrollRef }) {
             precision: 'mediump',
           }}
           onCreated={({ gl }) => {
-            gl.setClearColor(0x000000, 1);
+            gl.setClearColor(0x0e1517, 1);
             gl.toneMapping = THREE.ACESFilmicToneMapping;
             gl.toneMappingExposure = 1.1;
           }}
         >
-          <color attach="background" args={['#000000']} />
-          <fog attach="fog" args={['#000000', 30, 200]} />
+          <color attach="background" args={['#0E1517']} />
+          <fog attach="fog" args={['#0E1517', 30, 200]} />
           <Suspense fallback={null}>
             <TunnelScene scrollDepthRef={scrollDepthRef} travelRef={travelRef} />
           </Suspense>
