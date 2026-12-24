@@ -12,10 +12,6 @@ const CONTACT_LINKS = [
     href: 'mailto:harsh25006@gmail.com',
     label: '✉ harsh25006@gmail.com',
   },
-  {
-    href: 'tel:+918077490190',
-    label: '📱 +91 8077490190',
-  },
 ];
 
 const SOCIAL = [

@@ -1,20 +1,135 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <script>
-      try {
-        if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark'
-      } catch {}
-    </script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="/favicon.svg" />
-    <link rel="preload" as="image" href="/computer.png" />
-    <meta name="description" content="Harsh, backend developer and Engineering Physics student at NIT Hamirpur. Explore my collaborative whiteboard built with Spring Boot, WebSocket and PostgreSQL." />
-    <title>Harsh — Backend Developer</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harsh | Backend developer</title>
+<meta name="description" content="Harsh studies Engineering Physics at NIT Hamirpur. Read about his collaborative whiteboard and CreditFlow.">
+<meta name="theme-color" content="#faf8f2">
+<link rel="canonical" href="https://harsh-portfolio-25.vercel.app/">
+<meta property="og:title" content="Harsh | Backend developer">
+<meta property="og:description" content="Harsh, backend developer and Engineering Physics student at NIT Hamirpur.">
+<meta property="og:image" content="https://harsh-portfolio-25.vercel.app/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Harsh","jobTitle":"Backend developer","affiliation":{"@type":"CollegeOrUniversity","name":"NIT Hamirpur"},"email":"harsh25006@gmail.com","sameAs":["https://github.com/harshxd2006","https://www.linkedin.com/in/harsh--25abc25/"]}</script>
+<script>
+try { document.documentElement.dataset.theme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light') } catch {}
+document.documentElement.classList.add('js')
+</script>
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/styles.css">
+<script type="module" src="/main.js"></script>
+</head>
+<body id="home">
+<a href="#projects" class="skip">Skip to work</a>
+<header>
+  <div class="identity">
+    <div class="masthead"><h1><a href="#home">Harsh</a></h1>
+    <button id="theme" aria-label="Dark theme" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button></div>
+    <p class="role">Backend developer</p>
+    <p class="bio">I study Engineering Physics at NIT&nbsp;Hamirpur. I’m looking for a backend internship.</p>
+    <div class="connect"><a href="/Harsh-CV.pdf" download>Download CV</a><a class="social" aria-label="GitHub" title="GitHub" href="https://github.com/harshxd2006"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 496 512" aria-hidden="true" focusable="false" height="23" width="23" xmlns="http://www.w3.org/2000/svg"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"></path></svg></a></div>
+  </div>
+  <nav aria-label="Portfolio">
+    <a href="#case-study">Whiteboard</a>
+    <a href="#creditflow">CreditFlow</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <span aria-hidden="true"></span>
+  </nav>
+</header>
+<main id="projects" tabindex="-1">
+<article id="case-study" tabindex="-1">
+  <h2><span>Collaborative</span> <em>whiteboard</em></h2>
+  <p class="lead">I’m building a shared canvas where people can draw, move shapes and edit notes together.</p>
+  <div class="actions">
+    <a class="action" href="#whiteboard-demo">Try the whiteboard</a>
+    <a href="https://github.com/harshxd2006/Exaclidraw-frontend/tree/main/exacollab-backend">Backend code</a>
+    <a href="https://github.com/harshxd2006/Exaclidraw-frontend/tree/main/js">Frontend code</a>
+  </div>
+  <details id="whiteboard-demo">
+    <summary>Close drawing demo</summary>
+    <div class="demo-body">
+    <p>Draw on either side. The other editor mirrors your strokes. Open a second tab to try it across windows in the same browser.</p>
+    <div class="editors">
+      <div>Editor A<svg viewBox="0 0 480 240" aria-label="Editor A drawing surface"></svg></div>
+      <div>Editor B<svg viewBox="0 0 480 240" aria-label="Editor B drawing surface"></svg></div>
+    </div>
+    <div class="actions"><button id="sample">Draw a sample</button><button id="clear">Clear both</button><a id="second" href="#whiteboard-demo" target="_blank" rel="noopener">Open second tab</a></div>
+    <small>This local preview uses BroadcastChannel. The application uses WebSocket rooms.</small>
+    <div id="sync" class="sr" role="status"></div>
+    </div>
+  </details>
+  <section class="decision">
+    <h3>When edits arrive out of order</h3>
+    <p>Suppose I move a rectangle while I’m offline. You delete it before I reconnect. My move arrives last, but it’s the older edit.</p>
+    <p>I wrote the backend in Java with Spring Boot. It keeps a version for each shape, even after deletion. When my move arrives at version 7 and your deletion is already at version 8, the server ignores my move.</p>
+    <figure>
+      <figcaption><a href="https://github.com/harshxd2006/Exaclidraw-frontend/blob/main/exacollab-backend/src/main/java/com/harsh/exacollab/service/RoomStateService.java#L247-L251">RoomStateService.java</a></figcaption>
+      <pre tabindex="0" aria-label="Excerpt from the version check"><code><span>long</span> baseVersion = Math.max(existingVersion, deletedVersion);
+<span>if</span> (incomingVersion &lt;= baseVersion) {
+    restoreAuthoritativeState(
+        elementId, existing,
+        existingVersion, deletedVersion,
+        floorVersion, acceptedUpserts,
+        acceptedDeletions
+    );
+    <span>continue</span>;
+}</code></pre>
+    </figure>
+    <p>There’s a storage cost to remembering deletions. I cap the history and keep a minimum version number so the server can still recognize stale edits after it drops older records.</p>
+  </section>
+  <details id="architecture">
+    <summary>How an edit reaches the room</summary>
+    <div>
+      <p>The editor previews a drag on a separate canvas and sends just the changed shapes and deletion versions over STOMP.</p>
+      <p>The controller checks each person’s role. Owners and editors can draw. Viewers can follow along. The room service checks versions before sharing changes with subscribers.</p>
+      <p>I store the room scene as JSONB in PostgreSQL. Cursor movements have their own topic so they stay out of the saved drawing. Personal drawings use REST.</p>
+      <div class="actions"><a href="https://github.com/harshxd2006/Exaclidraw-frontend/blob/main/js/features/api/drawing-sync.js">Editor</a><a href="https://github.com/harshxd2006/Exaclidraw-frontend/blob/main/exacollab-backend/src/main/java/com/harsh/exacollab/controller/CollaborationController.java">Controller</a><a href="https://github.com/harshxd2006/Exaclidraw-frontend/blob/main/exacollab-backend/src/main/java/com/harsh/exacollab/service/RoomStateService.java">Room service</a><a href="https://github.com/harshxd2006/Exaclidraw-frontend/blob/main/exacollab-backend/src/main/java/com/harsh/exacollab/entity/RoomState.java">Room state</a><a href="https://github.com/harshxd2006/Exaclidraw-frontend/tree/main/exacollab-backend/src/test/java/com/harsh/exacollab/security">Backend tests</a></div>
+    </div>
+  </details>
+</article>
+<article id="creditflow" tabindex="-1">
+  <h2>Credit<em>Flow</em></h2>
+  <p class="lead">I worked on credit assessment for people with little borrowing history.</p>
+  <p>A salary deposit tells us how much someone earns. To understand what’s left after expenses, we also looked at money moving out of the account.</p>
+  <p>We used bank statements and salary data in a logistic regression model. The React dashboard presents the assessment with an explanation and next steps for the borrower.</p>
+  <a href="https://github.com/harshxd2006/Credit-Flow">CreditFlow source code</a>
+</article>
+<section id="about" tabindex="-1">
+  <h2>About <em>me</em></h2>
+  <p>I started my B.Tech in Engineering Physics at NIT Hamirpur in August 2024. At RoboWeek 2025 I built a bot from scratch in 24 hours. It won Mecha Mayhem and Bowl the Derby.</p>
+  <p>As an executive with Team ABRAXAS, I built an RC car game and helped run Physics Carnival and National Science Day.</p>
+  <section id="education" aria-labelledby="education-title">
+    <h3 id="education-title">Education</h3>
+    <div class="degree">
+      <div>
+        <p class="period">August 2024 – Present</p>
+        <h4>B.Tech in <em>Engineering Physics</em></h4>
+        <p>National Institute of Technology, Hamirpur, Himachal Pradesh</p>
+      </div>
+      <p class="grade">CGPA<span><strong>7.78</strong> / 10.00</span></p>
+    </div>
+    <div class="school">
+      <h4>KCM Senior Secondary School, Moradabad</h4>
+      <dl>
+        <div><dt>Intermediate, Class XII</dt><dd>2023</dd><dd>94% – CBSE</dd></div>
+        <div><dt>High School, Class X</dt><dd>2021</dd><dd>92% – CBSE</dd></div>
+      </dl>
+    </div>
+  </section>
+  <h3 id="skills">Tools I use</h3>
+  <p>Spring MVC, Hibernate, JPA, REST APIs, WebSocket, STOMP, PostgreSQL and MySQL. I also work with C++, JavaScript, HTML, CSS, Git, Linux and Windows.</p>
+  <h3>Other projects</h3>
+  <p>I built an Android calculator with Flutter and Dart.</p>
+  <div class="actions"><a href="https://github.com/harshxd2006/portfolio">Portfolio source code</a></div>
+</section>
+<footer id="contact" tabindex="-1">
+  <h2>Contact</h2>
+  <a class="email" href="mailto:harsh25006@gmail.com"><span>harsh25006@gmail.com</span></a>
+  <div class="actions"><a class="social" aria-label="GitHub" title="GitHub" href="https://github.com/harshxd2006"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 496 512" aria-hidden="true" focusable="false" height="23" width="23" xmlns="http://www.w3.org/2000/svg"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"></path></svg></a><a class="social" aria-label="LinkedIn" title="LinkedIn" href="https://www.linkedin.com/in/harsh--25abc25/"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" aria-hidden="true" focusable="false" height="23" width="23" xmlns="http://www.w3.org/2000/svg"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg></a><a class="social" aria-label="Instagram" title="Instagram" href="https://www.instagram.com/itsharsh4433"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" aria-hidden="true" focusable="false" height="23" width="23" xmlns="http://www.w3.org/2000/svg"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg></a><a href="/Harsh-CV.pdf" download>CV (130 KB)</a></div>
+  <a href="#home">Back to top</a>
+</footer>
+</main>
+</body>
 </html>

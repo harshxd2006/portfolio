@@ -11,10 +11,10 @@ const email = 'harsh25006@gmail.com'
 const nav = ['Home','Projects','Skills','About','Contact']
 const projects = [
   ['Personal portfolio', 'The site you’re on. I built the interactive drawing surface with React, SVG and pointer events.', github+'/portfolio'],
-  ...FLAGSHIP_PROJECTS.map(({name},i) => [
-    name, i ? 'An insurance comparison tool that combines live risk data with recommendations from over 20 plans.' :
+  ...FLAGSHIP_PROJECTS.map(({name}) => [
+    name,
     'A credit assessment platform that uses cash flow and salary data to explain a borrower’s risk score.',
-    github+(i ? '/InsureSense-GenAI-Hackathon---' : '/Credit-Flow')
+    github+'/Credit-Flow'
   ]),
   ...MORE_PROJECTS.map(({name,description,link}) => [name,description,link])
 ]
@@ -110,9 +110,7 @@ function About() {
     <div className="row"><h3>Team ABRAXAS</h3><p>As an executive since January 2025, I’ve built an RC car game and helped organize Physics Carnival and National Science Day.</p></div>
     <div className="row achievements" id="achievements"><h3>Achievements</h3>
       <ol>
-        <li><time>2026</time><h4>INNOVFEST · 11th of 850+ teams</h4><p>CreditFlow reached the fintech grand finale at Chandigarh University.</p></li>
         <li><time>2025</time><h4>RoboWeek · Two first places</h4><p>I built a bot from scratch in 24 hours and won Mecha Mayhem and Bowl the Derby at NIT Hamirpur.</p></li>
-        <li><time>2025</time><h4>GDG HackCentrix · 16th of 390+ teams</h4><p>In Mathura, I worked on credit assessment for people without a traditional credit history.</p></li>
       </ol>
     </div>
   </div></section>
@@ -127,7 +125,7 @@ export default function App() {
       <p>I’m open to backend internships, collaborations and hackathons.</p>
       <a className="textlink" href={'mailto:'+email}>{email} <FiArrowUpRight/></a>
       <div className="actions"><Socials/><a aria-label="Instagram" href="https://www.instagram.com/itsharsh4433"><FaInstagram/></a>
-      <a href="tel:+918077490190">+91 80774 90190</a><a href="#home" aria-label="Back to top"><FiArrowUp/></a></div>
+      <a href="#home" aria-label="Back to top"><FiArrowUp/></a></div>
     </div></footer>
   </>
 }

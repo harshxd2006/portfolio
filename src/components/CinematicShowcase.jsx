@@ -82,26 +82,6 @@ const panels = [
         text:
           "A privacy-first AI credit scoring system for India's 400M unbanked citizens. Built with Logistic Regression, Pandas, React.js, Node.js and MongoDB. Delivers transparent risk reports and financial roadmaps.",
       },
-      {
-        type: 'achievement',
-        text: '11th / 850+ teams — INNOVFEST 2026 · Selected for Grand Finale at Chandigarh University',
-      },
-      { type: 'link', text: 'View on GitHub ↗', href: 'https://github.com/harshxd2006' },
-    ],
-  },
-  {
-    id: 'insuresense',
-    direction: -1,
-    items: [
-      { type: 'label', text: '03 — FLAGSHIP PROJECT' },
-      { type: 'headline', text: 'InsureSense' },
-      { type: 'tag', text: 'Multi-Agent AI System' },
-      {
-        type: 'body',
-        text:
-          'Real-time insurance risk assessment powered by 5+ live APIs — travel, weather, health, accidents, climate. Multi-agent parallel processing scores users 0–100 and recommends from 20+ insurance plans via Gemini API.',
-      },
-      { type: 'achievement', text: '16th / 390+ teams — GDG HackCentrix 2025, Mathura' },
       { type: 'link', text: 'View on GitHub ↗', href: 'https://github.com/harshxd2006' },
     ],
   },
@@ -111,7 +91,6 @@ const panels = [
     items: [
       { type: 'label', text: '04 — ALSO SHIPPED' },
       { type: 'headline', text: 'Other Builds' },
-      { type: 'project', text: 'Stack AI — AI tool discovery platform. React.js, Vercel. Visit ↗', href: 'https://stack-ai-26.vercel.app/' },
       { type: 'project', text: 'Smart Calculator — Extended calculator app in Flutter/Dart for Android.' },
     ],
   },
@@ -143,8 +122,6 @@ const panels = [
     items: [
       { type: 'label', text: '06 — BATTLE RECORD' },
       { type: 'headline', text: "Where I've shown up." },
-      { type: 'timeline', text: '2026 · 11th / 850+ — AI Hack Matrix INNOVFEST 2026, Grand Finale' },
-      { type: 'timeline', text: '2025 · 16th / 390+ — GDG HackCentrix, Mathura' },
       { type: 'timeline', text: '2025 · 1st Place — Mecha Mayhem & Bowl the Derby, RoboWeek NIT Hamirpur' },
       { type: 'timeline', text: '2025 · Executive · Team ABRAXAS — RC car, Physics Carnival, Science Day' },
       { type: 'timeline', text: '2024 · B.Tech Engineering Physics · NIT Hamirpur · CGPA 7.58' },
@@ -169,7 +146,6 @@ const panels = [
       { type: 'headline', text: "Let's build something." },
       { type: 'body', text: 'Open to collabs, internships and hackathon teams.' },
       { type: 'link', text: 'harsh25006@gmail.com', href: 'mailto:harsh25006@gmail.com' },
-      { type: 'link', text: '+91 8077490190', href: 'tel:+918077490190' },
       { type: 'icons' },
       { type: 'footer', text: '2026 © Harsh. All Rights Reserved.' },
     ],

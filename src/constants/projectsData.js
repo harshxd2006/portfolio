@@ -12,25 +12,6 @@ export const FLAGSHIP_PROJECTS = [
       { label: 'Output', detail: 'Transparent risk report + roadmap' },
     ],
     achievements: [
-      '11th / 850+ teams — INNOVFEST 2026 FinTech',
-      '16th / 390+ teams — GDG HackCentrix 2025',
-    ],
-    github: 'https://github.com/harshxd2006',
-  },
-  {
-    index: '02',
-    label: 'MULTI-AGENT AI SYSTEM',
-    name: 'InsureSense',
-    tags: ['React.js', 'Gemini API', 'Node.js', 'News API'],
-    architecture: [
-      { label: 'Risk Engine', detail: 'Multi-agent parallel assessment' },
-      {
-        label: 'Data Pipeline',
-        detail: '5+ real-time APIs (travel, weather, health, accidents, climate)',
-      },
-      { label: 'AI Interface', detail: 'Gemini API conversational layer' },
-      { label: 'Scoring System', detail: '0-100 real-time risk score' },
-      { label: 'Insurance Layer', detail: '20+ plans integrated' },
     ],
     github: 'https://github.com/harshxd2006',
   },
@@ -38,16 +19,7 @@ export const FLAGSHIP_PROJECTS = [
 
 export const MORE_PROJECTS = [
   {
-    index: '03',
-    label: 'AI TOOL DIRECTORY',
-    name: 'Stack AI',
-    stack: ['React.js', 'Vercel'],
-    description:
-      'Discovery platform for AI tools by category with search and filter UX.',
-    link: 'https://stack-ai-26.vercel.app/',
-  },
-  {
-    index: '04',
+    index: '02',
     label: 'MOBILE APPLICATION',
     name: 'Smart Calculator',
     stack: ['Flutter', 'Dart'],
@@ -58,18 +30,6 @@ export const MORE_PROJECTS = [
 ];
 
 export const TIMELINE_ENTRIES = [
-  {
-    year: '2026',
-    title: '11th / 850+ — AI Hack Matrix INNOVFEST 2026',
-    description:
-      'CreditFlow — FinTech Category. Selected for offline Grand Finale at Chandigarh University. Competed against teams from IITs, NITs & IIITs nationwide.',
-  },
-  {
-    year: '2025',
-    title: '16th / 390+ — GDG HackCentrix, Mathura',
-    description:
-      'CreditFlow — privacy-first AI credit assessment platform for 400M unbanked Indians.',
-  },
   {
     year: '2025',
     title: '1st Place — Mecha Mayhem & Bowl the Derby',
